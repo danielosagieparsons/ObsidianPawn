@@ -1,0 +1,146 @@
+#chessboard {
+  display: grid;
+  grid-template-columns: repeat(8, 60px);
+  grid-template-rows: repeat(8, 60px);
+  width: 480px;
+  height: 480px;
+  border: 3px solid #333;
+}
+
+.square {
+  width: 60px;
+  height: 60px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 36px;
+}
+
+.light {
+  background-color: #f0d9b5;
+}
+
+.dark {
+  background-color: #b58863;
+}
+.coordinate {
+  position: absolute;
+  font-size: 12px;
+  color: #333;
+}
+
+/* pieces */
+.wpawn {
+  width: 60px;
+  height: 60px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-image: url("wP.png");
+  background-size: contain;
+}
+.wbishop {
+  width: 60px;
+  height: 60px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-image: url("wB.png");
+  background-size: contain;
+}
+
+.wknight {
+  width: 60px;
+  height: 60px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-image: url("wN.png");
+  background-size: contain;
+}
+.wrook {
+  width: 60px;
+  height: 60px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-image: url("wR.png");
+  background-size: contain;
+}
+
+.wking {
+  width: 60px;
+  height: 60px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-image: url("wK.png");
+  background-size: contain;
+}
+.wqueen {
+  width: 60px;
+  height: 60px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-image: url("wQ.png");
+  background-size: contain;
+}
+/* pieces black */
+
+.bpawn {
+  width: 60px;
+  height: 60px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-image: url("bP.png");
+  background-size: contain;
+}
+.bbishop {
+  width: 60px;
+  height: 60px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-image: url("bB.png");
+  background-size: contain;
+}
+
+.bknight {
+  width: 60px;
+  height: 60px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-image: url("bN.png");
+  background-size: contain;
+}
+.brook {
+  width: 60px;
+  height: 60px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-image: url("bR.png");
+  background-size: contain;
+}
+
+.bking {
+  width: 60px;
+  height: 60px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-image: url("bK.png");
+  background-size: contain;
+}
+.bqueen {
+  width: 60px;
+  height: 60px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-image: url("bQ.png");
+  background-size: contain;
+}
